@@ -2,3 +2,9 @@ wallet.json
 *.keypair.json
 node_modules/
 .output/
+kit/
+kit.tgz
+.tmp/
+BUILD-STATUS.md
+entry/
+out/
